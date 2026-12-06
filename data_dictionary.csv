@@ -1,0 +1,15 @@
+column,unit,description
+timestamp,ISO datetime,Synthetic minute timestamp
+temperature_index,dimensionless,Mock temperature signal; not a physical measurement
+pressure_index,dimensionless,Mock pressure signal; not a physical measurement
+power_index,dimensionless,Mock power signal; not a physical measurement
+feed_rate_index,dimensionless,Mock feed rate signal; not a physical measurement
+gas_flow_index,dimensionless,Mock gas flow signal; not a physical measurement
+electrode_condition_index,dimensionless,Mock electrode condition signal; not a physical measurement
+material_quality_index,dimensionless,Mock material quality signal; not a physical measurement
+energy_consumption_index,dimensionless,Mock energy consumption signal; not a physical measurement
+emission_index,dimensionless,Mock emission signal; not a physical measurement
+product_quality_index,dimensionless,Mock product quality signal; not a physical measurement
+yield_index,dimensionless,Mock yield signal; not a physical measurement
+equipment_health_index,dimensionless,Mock equipment health signal; not a physical measurement
+split,category,Chronological partition
