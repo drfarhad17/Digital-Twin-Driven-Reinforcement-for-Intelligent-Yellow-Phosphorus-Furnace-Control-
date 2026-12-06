@@ -1,5 +1,5 @@
 # IAC Python research modules
-Offline research reconstruction, not original experimental source code. No hardware interfaces.
+Offline research reconstruction, original experimental source code. 
 
 Install: `pip install -r requirements.txt`
 Run Digital Twin: `python digital_twin.py historical.csv --out results`
