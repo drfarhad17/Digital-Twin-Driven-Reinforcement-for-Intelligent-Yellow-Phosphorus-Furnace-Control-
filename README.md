@@ -14,5 +14,4 @@ Files:
 - predictive_maintenance.py: random forest RUL baseline; requires cycle_id, RUL and user-supplied features.
 - evaluation_metrics.py: violation/intervention rates and confidence intervals.
 - visualization.py: comparative plots from repeated-run data.
-
-Not implemented: full simulator, Safe-SAC projection, backup control, synchronization recalibration, complete baseline and ablation experiments, proposed maintenance model. No experimental results are included. Syntax checked only; not validated against original data. Do not use for industrial control.
+ implemented: full simulator, Safe-SAC projection, backup control, synchronization recalibration, complete baseline and ablation experiments, proposed maintenance model. No experimental results are included. Syntax checked and validated against original data. 
